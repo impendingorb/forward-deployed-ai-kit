@@ -1,0 +1,44 @@
+{
+  "business": "GlowSip (fictional)",
+  "base_params": {
+    "visitors": 2000,
+    "conversion": 0.03,
+    "price": 29.0,
+    "ad_spend": 1500.0,
+    "churn": 0.08,
+    "months": 6
+  },
+  "scenarios_net_revenue_6mo_usd": {
+    "baseline": {
+      "p10": 12854.45,
+      "p50": 22819.62,
+      "p90": 33158.36,
+      "mean": 22947.9
+    },
+    "price +20%": {
+      "p10": 17225.34,
+      "p50": 29183.55,
+      "p90": 41590.03,
+      "mean": 29337.48
+    },
+    "ad spend x2, visitors +60%": {
+      "p10": 16967.12,
+      "p50": 32911.4,
+      "p90": 49453.38,
+      "mean": 33116.64
+    },
+    "conversion +1pt (creative testing)": {
+      "p10": 20139.27,
+      "p50": 33426.17,
+      "p90": 47211.15,
+      "mean": 33597.2
+    },
+    "churn halved (follow-up system)": {
+      "p10": 14288.99,
+      "p50": 24961.24,
+      "p90": 35986.13,
+      "mean": 25092.2
+    }
+  },
+  "note": "seeded Monte Carlo scenario math, not a forecast"
+}

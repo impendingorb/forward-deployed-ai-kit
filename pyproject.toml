@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forward-deployed-ai-kit"
+version = "0.1.0"
+description = "Forward-deployed AI enablement demo: approved-source ingest, human-approved drafts, eval harness. Stdlib-only core."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "ImpendingOrb" }]
+keywords = ["ai-agents", "human-in-the-loop", "eval-harness", "knowledge-ingest"]
+dependencies = []
+
+[project.scripts]
+cortex-brain = "cortex.cortex_brain:main"
+cortex-pipeline = "cortex.cortex_pipeline:main"
+draft-check = "evals.checker:main"
+
+[tool.setuptools]
+packages = ["cortex", "evals"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

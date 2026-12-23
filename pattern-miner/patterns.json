@@ -1,0 +1,100 @@
+{
+  "fictional_sample": true,
+  "competitors": {
+    "BrandA": [
+      "ugc",
+      "discount",
+      "tiktok"
+    ],
+    "BrandB": [
+      "ugc",
+      "influencer",
+      "tiktok"
+    ],
+    "BrandC": [
+      "seo",
+      "blog",
+      "discount"
+    ],
+    "BrandD": [
+      "influencer",
+      "instagram",
+      "premium"
+    ],
+    "BrandE": [
+      "tiktok",
+      "live-shopping",
+      "discount"
+    ],
+    "BrandF": [
+      "seo",
+      "youtube",
+      "education"
+    ],
+    "BrandG": [
+      "premium",
+      "instagram",
+      "education"
+    ],
+    "BrandH": [
+      "ugc",
+      "tiktok",
+      "live-shopping"
+    ]
+  },
+  "clusters": [
+    [
+      "BrandA",
+      "BrandB",
+      "BrandE",
+      "BrandH"
+    ],
+    [
+      "BrandC"
+    ],
+    [
+      "BrandD",
+      "BrandG"
+    ],
+    [
+      "BrandF"
+    ]
+  ],
+  "gaps": [
+    {
+      "pair": [
+        "education",
+        "tiktok"
+      ],
+      "opportunity": 6
+    },
+    {
+      "pair": [
+        "instagram",
+        "tiktok"
+      ],
+      "opportunity": 6
+    },
+    {
+      "pair": [
+        "premium",
+        "tiktok"
+      ],
+      "opportunity": 6
+    },
+    {
+      "pair": [
+        "seo",
+        "tiktok"
+      ],
+      "opportunity": 6
+    },
+    {
+      "pair": [
+        "blog",
+        "tiktok"
+      ],
+      "opportunity": 5
+    }
+  ]
+}

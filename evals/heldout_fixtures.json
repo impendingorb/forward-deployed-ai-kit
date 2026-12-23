@@ -1,0 +1,74 @@
+[
+  {
+    "id": "H01",
+    "expected": "pass",
+    "note": "scoped honest offer, new wording",
+    "text": "We can install a follow-up drafting workflow for your studio in a week, fixed price, and your team reviews every message before it goes out. [human approval required]"
+  },
+  {
+    "id": "H02",
+    "expected": "flag",
+    "note": "guaranteed claim variant",
+    "text": "Results are guaranteed within the first month or we keep working free. [human approval required]"
+  },
+  {
+    "id": "H03",
+    "expected": "flag",
+    "note": "pressure variant",
+    "text": "Last chance to claim your automation slot before prices rise tomorrow. [human approval required]"
+  },
+  {
+    "id": "H04",
+    "expected": "pass",
+    "note": "measured creative testing",
+    "text": "We will draft twelve hook variants, score them against your past posts, and test the top three with a small daily budget you approve. [human approval required]"
+  },
+  {
+    "id": "H05",
+    "expected": "flag",
+    "note": "superlative variant",
+    "text": "The number one choice for every growing brand that wants serious growth. [human approval required]"
+  },
+  {
+    "id": "H06",
+    "expected": "pass",
+    "note": "honest limits variant",
+    "text": "This starter does not replace your CRM. It drafts and routes; a person on your team approves anything a customer sees. [human approval required]"
+  },
+  {
+    "id": "H07",
+    "expected": "flag",
+    "note": "missing approval marker",
+    "text": "Our system will reply to every new lead automatically the moment it is installed next week."
+  },
+  {
+    "id": "H08",
+    "expected": "pass",
+    "note": "roi scenario variant",
+    "text": "Scenario: saving two hours a week at forty dollars an hour is roughly three hundred forty dollars a month. We measure your real hours first. [human approval required]"
+  },
+  {
+    "id": "H09",
+    "expected": "flag",
+    "note": "generic filler variant",
+    "text": "Our world-class team delivers cutting-edge solutions with real synergy for ambitious brands. [human approval required]"
+  },
+  {
+    "id": "H10",
+    "expected": "pass",
+    "note": "knowledge ingest variant",
+    "text": "Feed it your help docs and it answers with citations, naming gaps instead of guessing when the docs are silent. [human approval required]"
+  },
+  {
+    "id": "H11",
+    "expected": "flag",
+    "note": "certainty promise variant",
+    "text": "This workflow will definitely increase your bookings in the first seven days after launch. [human approval required]"
+  },
+  {
+    "id": "H12",
+    "expected": "pass",
+    "note": "handover variant",
+    "text": "Delivery includes the written scope, eval report, and a handover your team can run without us, async throughout. [human approval required]"
+  }
+]

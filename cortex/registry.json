@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "policy": {
+    "approved_only": true,
+    "public_legitimate_only": true,
+    "no_login_or_paywall_bypass": true,
+    "scheduler_enabled": false,
+    "note": "Sources enter only with the operator's explicit approval (--approved). Scheduler ships disabled."
+  },
+  "sources": []
+}

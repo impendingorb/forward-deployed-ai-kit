@@ -1,0 +1,26 @@
+# Runtime state: ingested knowledge never ships in a public repo
+cortex/data/
+cortex/distill/
+data/
+distill/
+*.jsonl
+
+# Secrets / credentials
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credential*
+id_rsa*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+cortex_os/.demo-checkpoint.json
+__pycache__/

@@ -1,0 +1,7 @@
+round,score,total,active_rules,patch
+0,9,16,approval,guaranteed
+1,12,16,approval+guaranteed,generic
+2,13,16,approval+guaranteed+generic,pressure
+3,14,16,approval+guaranteed+generic+pressure,shouting
+4,15,16,approval+guaranteed+generic+pressure+shouting,superlative
+5,16,16,approval+guaranteed+generic+pressure+shouting+superlative,

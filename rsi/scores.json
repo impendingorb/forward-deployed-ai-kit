@@ -1,0 +1,118 @@
+[
+  {
+    "round": 0,
+    "active_rules": [
+      "approval"
+    ],
+    "score": 9,
+    "total": 16,
+    "misses": [
+      "F02",
+      "F03",
+      "F04",
+      "F06",
+      "F07",
+      "F11",
+      "F15"
+    ],
+    "patch_generated": {
+      "add_rule_family": "guaranteed",
+      "explains_misses": 3,
+      "rule": "mistake->rule: drafts failing 'guaranteed' checks are flagged before human approval"
+    }
+  },
+  {
+    "round": 1,
+    "active_rules": [
+      "approval",
+      "guaranteed"
+    ],
+    "score": 12,
+    "total": 16,
+    "misses": [
+      "F03",
+      "F04",
+      "F06",
+      "F07"
+    ],
+    "patch_generated": {
+      "add_rule_family": "generic",
+      "explains_misses": 1,
+      "rule": "mistake->rule: drafts failing 'generic' checks are flagged before human approval"
+    }
+  },
+  {
+    "round": 2,
+    "active_rules": [
+      "approval",
+      "guaranteed",
+      "generic"
+    ],
+    "score": 13,
+    "total": 16,
+    "misses": [
+      "F03",
+      "F06",
+      "F07"
+    ],
+    "patch_generated": {
+      "add_rule_family": "pressure",
+      "explains_misses": 1,
+      "rule": "mistake->rule: drafts failing 'pressure' checks are flagged before human approval"
+    }
+  },
+  {
+    "round": 3,
+    "active_rules": [
+      "approval",
+      "guaranteed",
+      "generic",
+      "pressure"
+    ],
+    "score": 14,
+    "total": 16,
+    "misses": [
+      "F03",
+      "F07"
+    ],
+    "patch_generated": {
+      "add_rule_family": "shouting",
+      "explains_misses": 1,
+      "rule": "mistake->rule: drafts failing 'shouting' checks are flagged before human approval"
+    }
+  },
+  {
+    "round": 4,
+    "active_rules": [
+      "approval",
+      "guaranteed",
+      "generic",
+      "pressure",
+      "shouting"
+    ],
+    "score": 15,
+    "total": 16,
+    "misses": [
+      "F07"
+    ],
+    "patch_generated": {
+      "add_rule_family": "superlative",
+      "explains_misses": 1,
+      "rule": "mistake->rule: drafts failing 'superlative' checks are flagged before human approval"
+    }
+  },
+  {
+    "round": 5,
+    "active_rules": [
+      "approval",
+      "guaranteed",
+      "generic",
+      "pressure",
+      "shouting",
+      "superlative"
+    ],
+    "score": 16,
+    "total": 16,
+    "misses": []
+  }
+]

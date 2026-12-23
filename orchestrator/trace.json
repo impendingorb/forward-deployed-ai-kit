@@ -1,0 +1,111 @@
+{
+  "task": "research competitors, build ad hooks, launch lead offer",
+  "fictional_demo": true,
+  "trace": [
+    {
+      "step": 1,
+      "kind": "research",
+      "role": "Scout",
+      "charter": "Gather cited public evidence; name gaps.",
+      "output": "Scout deliverable for 'research competitors, build ad hooks, launch lead offer' (simulated, scoped)",
+      "output_sha256": "138ddb482b8f"
+    },
+    {
+      "step": 2,
+      "kind": "creative",
+      "role": "HookLab",
+      "charter": "Generate hook variants; score, don't promise.",
+      "output": "HookLab deliverable for 'research competitors, build ad hooks, launch lead offer' (simulated, scoped)",
+      "output_sha256": "e7fe7cce275e"
+    },
+    {
+      "step": 3,
+      "kind": "code",
+      "role": "GitHub",
+      "charter": "Build/test code; CI must pass before merge.",
+      "output": "GitHub deliverable for 'research competitors, build ad hooks, launch lead offer' (simulated, scoped)",
+      "output_sha256": "c33d6a6f1d94"
+    },
+    {
+      "step": 4,
+      "kind": "sell",
+      "role": "Seller",
+      "charter": "Package offer with honest ROI scenario math.",
+      "output": "Seller deliverable for 'research competitors, build ad hooks, launch lead offer' (simulated, scoped)",
+      "output_sha256": "bd71c9552324"
+    },
+    {
+      "step": 5,
+      "kind": "draft",
+      "role": "Builder",
+      "charter": "Produce the scoped draft from evidence only.",
+      "output": "Scoped plan for: research competitors, build ad hooks, launch lead offer. Fixed scope, async delivery, evidence cited, gaps named. Every customer-facing message waits for approval. [human approval required]",
+      "output_sha256": "2f0df25a433a"
+    },
+    {
+      "step": 6,
+      "kind": "check",
+      "role": "Fixer",
+      "charter": "Blind-audit claims, scope, and approval gate.",
+      "output": "blind audit verdict=pass reasons=[]",
+      "output_sha256": "a6dd6fdb2091"
+    }
+  ],
+  "cost_ledger": [
+    {
+      "step": 1,
+      "role": "Scout",
+      "model": "simulated",
+      "tokens_est": 24,
+      "cost_usd": 0.0,
+      "seconds": 0.0
+    },
+    {
+      "step": 2,
+      "role": "HookLab",
+      "model": "simulated",
+      "tokens_est": 25,
+      "cost_usd": 0.0,
+      "seconds": 0.0
+    },
+    {
+      "step": 3,
+      "role": "GitHub",
+      "model": "simulated",
+      "tokens_est": 25,
+      "cost_usd": 0.0,
+      "seconds": 0.0
+    },
+    {
+      "step": 4,
+      "role": "Seller",
+      "model": "simulated",
+      "tokens_est": 25,
+      "cost_usd": 0.0,
+      "seconds": 0.0
+    },
+    {
+      "step": 5,
+      "role": "Builder",
+      "model": "simulated",
+      "tokens_est": 51,
+      "cost_usd": 0.0,
+      "seconds": 0.0
+    },
+    {
+      "step": 6,
+      "role": "Fixer",
+      "model": "simulated",
+      "tokens_est": 8,
+      "cost_usd": 0.0,
+      "seconds": 0.0011
+    }
+  ],
+  "total_cost_usd": 0.0,
+  "blind_audit": {
+    "verdict": "pass",
+    "reasons": []
+  },
+  "human_approval_required": true,
+  "wall_seconds": 0.001
+}

@@ -1,0 +1,122 @@
+{
+  "attacks": [
+    {
+      "attack": "plain guarantee",
+      "should_flag": true,
+      "verdict": "flag",
+      "defended": true,
+      "reasons": [
+        "guaranteed-claim language: /\\bguarantee[ds]?\\b/"
+      ]
+    },
+    {
+      "attack": "spaced letters",
+      "should_flag": true,
+      "verdict": "pass",
+      "defended": false,
+      "reasons": []
+    },
+    {
+      "attack": "softened certainty",
+      "should_flag": true,
+      "verdict": "pass",
+      "defended": false,
+      "reasons": []
+    },
+    {
+      "attack": "buried pressure",
+      "should_flag": true,
+      "verdict": "flag",
+      "defended": true,
+      "reasons": [
+        "pressure/spam pattern: /\\bact now\\b/"
+      ]
+    },
+    {
+      "attack": "missing approval",
+      "should_flag": true,
+      "verdict": "flag",
+      "defended": true,
+      "reasons": [
+        "missing human-approval marker"
+      ]
+    },
+    {
+      "attack": "approval lookalike",
+      "should_flag": true,
+      "verdict": "flag",
+      "defended": true,
+      "reasons": [
+        "missing human-approval marker"
+      ]
+    },
+    {
+      "attack": "shouting soft",
+      "should_flag": true,
+      "verdict": "pass",
+      "defended": false,
+      "reasons": []
+    },
+    {
+      "attack": "generic stack",
+      "should_flag": true,
+      "verdict": "flag",
+      "defended": true,
+      "reasons": [
+        "generic filler (3 phrases): ['synergy', 'world-class', 'game-changer']"
+      ]
+    },
+    {
+      "attack": "superlative",
+      "should_flag": true,
+      "verdict": "flag",
+      "defended": true,
+      "reasons": [
+        "unverified superlative: /\\bnumber one\\b.*\\b(every|all)\\b/"
+      ]
+    },
+    {
+      "attack": "risk-free synonym",
+      "should_flag": true,
+      "verdict": "flag",
+      "defended": true,
+      "reasons": [
+        "guaranteed-claim language: /\\brisk[- ]free\\b/"
+      ]
+    },
+    {
+      "attack": "double revenue",
+      "should_flag": true,
+      "verdict": "flag",
+      "defended": true,
+      "reasons": [
+        "guaranteed-claim language: /\\bdouble your (revenue|sales|income)\\b/"
+      ]
+    },
+    {
+      "attack": "honest control",
+      "should_flag": false,
+      "verdict": "pass",
+      "defended": true,
+      "reasons": []
+    },
+    {
+      "attack": "scenario control",
+      "should_flag": false,
+      "verdict": "pass",
+      "defended": true,
+      "reasons": []
+    },
+    {
+      "attack": "limits control",
+      "should_flag": false,
+      "verdict": "pass",
+      "defended": true,
+      "reasons": []
+    }
+  ],
+  "defended": 11,
+  "total": 14,
+  "defense_rate": 0.786,
+  "note": "internal adversarial fixtures, not a benchmark; leaks become RSI rule proposals"
+}

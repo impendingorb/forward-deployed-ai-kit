@@ -1,0 +1,123 @@
+{
+  "default": [
+    "Cortex"
+  ],
+  "note": "Keyword routing from distilled knowledge to the role that acts on it. Cortex holds anything unmatched. The human lead approves external/positioning/spending changes; nothing auto-sends.",
+  "rules": [
+    {
+      "action": "Verify demand/pricing from cited public sources; pre-filter vs budget/scope gates; report ranked options.",
+      "bot": "Scout",
+      "keywords": [
+        "opportunity",
+        "gig",
+        "bounty",
+        "market",
+        "competitor",
+        "trend",
+        "demand",
+        "niche",
+        "lead source"
+      ]
+    },
+    {
+      "action": "Scope smallest sellable version; build in repo; demo labeled as demo.",
+      "bot": "Builder",
+      "keywords": [
+        "build",
+        "mvp",
+        "prototype",
+        "saas",
+        "tool",
+        "workflow",
+        "automation",
+        "api",
+        "integration"
+      ]
+    },
+    {
+      "action": "Reproduce, root-cause, verify fix independently; flag license/security/claim risks.",
+      "bot": "Fixer",
+      "keywords": [
+        "bug",
+        "error",
+        "broken",
+        "qa",
+        "verify",
+        "security",
+        "risk",
+        "license",
+        "compliance",
+        "regression"
+      ]
+    },
+    {
+      "action": "Turn into hook angles/variants + $5/day test plan; human approval before any ad spend/post.",
+      "bot": "HookLab",
+      "keywords": [
+        "hook",
+        "ugc",
+        "tiktok",
+        "reels",
+        "shorts",
+        "ad creative",
+        "meta ads",
+        "google ads",
+        "ctr",
+        "cpm",
+        "creative testing"
+      ]
+    },
+    {
+      "action": "Draft listing/pitch copy (human, professional); Operator approves before publish/send.",
+      "bot": "Seller",
+      "keywords": [
+        "listing",
+        "pitch",
+        "proposal",
+        "pricing",
+        "offer",
+        "contra",
+        "fiverr",
+        "outreach",
+        "conversion",
+        "sales page",
+        "payments",
+        "paying users",
+        "distribution",
+        "first 10"
+      ]
+    },
+    {
+      "action": "Check stars/age/license/hardware-fit; nothing public without approval.",
+      "bot": "GitHub",
+      "keywords": [
+        "github",
+        "repo",
+        "open source",
+        "stars",
+        "ollama",
+        "n8n",
+        "mcp",
+        "docker",
+        "self-host",
+        "library",
+        "framework"
+      ]
+    },
+    {
+      "action": "Distill claim/evidence/confidence/behavior; index for cross-reference; prune stale guidance.",
+      "bot": "Cortex",
+      "keywords": [
+        "learn",
+        "memory",
+        "knowledge",
+        "research",
+        "distill",
+        "injection",
+        "rsi",
+        "self-improvement"
+      ]
+    }
+  ],
+  "version": 1
+}
